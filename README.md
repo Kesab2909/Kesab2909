@@ -1,45 +1,46 @@
 ## Hi there 👋
 
-<!--<div align="center">
+<div align="center">
 
-<!-- Top Slim Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0B1F16,100:0D1117&height=90&section=header&text=KESAB%20MAHARANA&fontSize=36&fontColor=39D353&fontAlignY=52" width="100%" alt="Kesab Maharana" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:111827,100:0B253A&height=130&section=header&text=KESAB%20MAHARANA&fontSize=38&fontColor=F8FAFC&fontAlignY=42&desc=Cloud%20%26%20Infrastructure%20Engineer%20%7C%20Systems%20%26%20Platform%20Engineering&descSize=13&descColor=38BDF8&descAlignY=66" width="100%" alt="Kesab Maharana" />
 
 <a href="https://github.com/Kesab2909">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=1100&color=56D364&center=true&vCenter=true&width=720&lines=%3E+Cloud+%26+Infrastructure+Engineer+%7C+Systems+%26+Platform+Engineering;%3E+AWS+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+Linux+Internals+%E2%80%A2+SRE;%3E+BSc+Computer+Science+%40+BITS+Pilani" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3000&pause=1400&color=34D399&center=true&vCenter=true&width=680&lines=Cloud+Infrastructure+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+Linux+Internals;Building+deterministic%2C+hardened%2C+production-grade+systems.;BSc+Computer+Science+%40+BITS+Pilani+%7C+Bengaluru%2C+India" alt="Typing SVG" />
 </a>
 
 </div>
 
 <br/>
 
-<!-- Hero Split: Green-Dot Portrait + Terminal Bio -->
 <table>
   <tr>
-    <td width="38%" align="center" valign="middle">
-      <img src="./dot-portrait.svg" width="240" alt="Kesab Maharana Dotted Portrait" />
+    <td width="34%" align="center" valign="middle">
+      <img src="./potrait.jpeg" width="230" alt="Kesab Maharana" />
     </td>
-    <td width="62%" valign="top">
-      <pre><code>kesab@control-plane:~$ whoami
-> Cloud &amp; Infrastructure Engineer | Systems &amp; Platform Enthusiast
-> BSc Computer Science @ BITS Pilani (Bengaluru, IN)
+    <td width="66%" valign="top">
+      <pre><code>$ cat ~/profile.yaml
 
-kesab@control-plane:~$ cat focus.yml
-focus:
-  cloud:      [AWS, Terraform, IaC, IAM/OIDC Security]
-  runtime:    [Linux Internals, Kubernetes, Docker, eBPF]
-  reliability:[SRE, Observability, CI/CD Gates, PITR/DR]
-  exploring:  [Distributed Systems, AI/GPU Infrastructure]</code></pre>
+name:      Kesab Maharana
+role:      Cloud &amp; Infrastructure Engineer
+focus:     Systems, Platform Engineering &amp; SRE
+education: BSc Computer Science @ BITS Pilani
+
+domains:
+  cloud:       [AWS, IAM/OIDC, Terraform, IaC]
+  containers:  [Kubernetes, Docker, Helm]
+  systems:     [Linux Internals, eBPF, Networking]
+  reliability: [CI/CD Gates, Observability, PITR/DR]
+  exploring:   [Distributed Systems, AI/GPU Infrastructure]</code></pre>
       <p align="left">
         <a href="https://www.linkedin.com/in/kesab-maharana-221a01352">
-          <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=39D353&labelColor=161B22" alt="LinkedIn" />
+          <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=161B22" alt="LinkedIn" />
         </a>
         &nbsp;
         <a href="https://github.com/Kesab2909?tab=repositories">
-          <img src="https://img.shields.io/badge/Repositories-0D1117?style=flat-square&logo=github&logoColor=E6EDF3&labelColor=161B22" alt="Repositories" />
+          <img src="https://img.shields.io/badge/Repositories-0D1117?style=flat-square&logo=github&logoColor=F8FAFC&labelColor=161B22" alt="Repositories" />
         </a>
         &nbsp;
-        <img src="https://img.shields.io/badge/Status-Building%20Systems-0D1117?style=flat-square&labelColor=161B22&color=39D353" alt="Status" />
+        <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20Systems-0D1117?style=flat-square&labelColor=161B22&color=34D399" alt="Focus" />
       </p>
     </td>
   </tr>
@@ -47,98 +48,86 @@ focus:
 
 ---
 
-### `//` Technical Stack
+### `01` &nbsp; Stack & Tooling
 
-| Layer | Tools & Technologies |
+| Domain | Technologies |
 | :--- | :--- |
-| **Cloud & IaC** | ![AWS](https://img.shields.io/badge/AWS-161B22?style=flat-square&logo=amazonaws&logoColor=39D353) ![Terraform](https://img.shields.io/badge/Terraform-161B22?style=flat-square&logo=terraform&logoColor=56D364) |
-| **Containers & Orchestration** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-161B22?style=flat-square&logo=kubernetes&logoColor=39D353) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=56D364) ![Helm](https://img.shields.io/badge/Helm-161B22?style=flat-square&logo=helm&logoColor=E6EDF3) |
-| **OS, CI/CD & Security** | ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=39D353) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&logo=githubactions&logoColor=56D364) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E6EDF3) |
-| **Observability & Languages** | `Go` `Python` `Bash` `Prometheus` `Grafana` `PostgreSQL` `DynamoDB` `Redis` |
+| **Cloud & IaC** | ![AWS](https://img.shields.io/badge/AWS-0D1117?style=flat-square&logo=amazonaws&logoColor=38BDF8) ![Terraform](https://img.shields.io/badge/Terraform-0D1117?style=flat-square&logo=terraform&logoColor=818CF8) |
+| **Containers & Orchestration** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-0D1117?style=flat-square&logo=kubernetes&logoColor=38BDF8) ![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=38BDF8) ![Helm](https://img.shields.io/badge/Helm-0D1117?style=flat-square&logo=helm&logoColor=94A3B8) |
+| **OS, CI/CD & Reliability** | ![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=F8FAFC) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0D1117?style=flat-square&logo=githubactions&logoColor=34D399) ![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=94A3B8) |
+| **Languages & Data** | `Go` `Python` `Bash` `PostgreSQL` `DynamoDB` `Redis` `Prometheus` `Grafana` |
 
 ---
 
-### `//` Selected Systems & Infrastructure Projects
+### `02` &nbsp; Featured Systems
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kesab2909/CellBlock">01 // CellBlock</a></h4>
-      <p>Workload containment system in Go &amp; Linux validated with an 8-attack breach-vs-containment proof matrix and median overhead benchmarking.</p>
+      <h4><a href="https://github.com/Kesab2909/CellBlock">CellBlock</a></h4>
+      <p>Workload containment system in Go and Linux validated with an 8-attack breach-vs-containment proof matrix and median overhead benchmarking.</p>
       <code>Go</code> &nbsp; <code>Linux</code> &nbsp; <code>Security</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kesab2909/ratchet">02 // Ratchet</a></h4>
+      <h4><a href="https://github.com/Kesab2909/ratchet">Ratchet</a></h4>
       <p>CI/CD SARIF security-regression gate with cross-OS determinism, SLSA provenance, and ~41 ms median overhead across zizmor, trivy, gitleaks, and checkov.</p>
       <code>Go</code> &nbsp; <code>CI/CD</code> &nbsp; <code>SLSA</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kesab2909/AWS-OIDC-security-baseline">03 // AWS Security Baseline</a></h4>
+      <h4><a href="https://github.com/Kesab2909/AWS-OIDC-security-baseline">AWS Security Baseline</a></h4>
       <p>Hardened Terraform and GitHub Actions OIDC configurations validated with live AWS STS OIDC proofs and actionlint.</p>
       <code>AWS</code> &nbsp; <code>Terraform</code> &nbsp; <code>OIDC</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kesab2909/Brahmarashtra">04 // Brahmarashtra</a></h4>
-      <p><i>[Replace with exact 1-line summary from your repo README]</i></p>
+      <h4><a href="https://github.com/Kesab2909/Brahmarashtra">Brahmarashtra</a></h4>
+      <p><i>Add a 1-line technical summary from your repository README.</i></p>
       <code>Systems</code> &nbsp; <code>Tooling</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kesab2909/Kylro">05 // Kylro</a></h4>
-      <p><i>[Replace with exact 1-line summary from your repo README]</i></p>
+      <h4><a href="https://github.com/Kesab2909/Kylro">Kylro</a></h4>
+      <p><i>Add a 1-line technical summary from your repository README.</i></p>
       <code>Platform</code> &nbsp; <code>Infrastructure</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kesab2909/KubeForge">06 // KubeForge</a></h4>
-      <p><i>[Replace with exact 1-line summary from your repo README]</i></p>
-      <code>Kubernetes</code> &nbsp; <code>Platform Engineering</code>
+      <h4><a href="https://github.com/Kesab2909/KubeForge">KubeForge</a></h4>
+      <p><i>Add a 1-line technical summary from your repository README.</i></p>
+      <code>Kubernetes</code> &nbsp; <code>Platform</code>
     </td>
   </tr>
 </table>
 
 ---
 
-### `//` Telemetry & Activity
+### `03` &nbsp; GitHub Telemetry
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kesab2909&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&icon_color=56D364&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kesab2909&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&langs_count=6" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Kesab2909&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=34D399&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kesab2909&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&langs_count=6" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Kesab2909&theme=dark&hide_border=true&background=0D1117&stroke=161B22&ring=39D353&fire=56D364&currStreakLabel=39D353&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Kesab2909&theme=dark&hide_border=true&background=0D1117&stroke=1E293B&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kesab2909&bg_color=0D1117&color=C9D1D9&line=39D353&point=56D364&area=true&area_color=0E4429&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kesab2909&theme=tokyonight" width="100%" alt="Profile Summary & Activity" />
 </div>
 
 ---
 
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B253A,50:111827,100:0D1117&height=80&section=footer" width="100%" alt="Footer" />
   <sub>
     <strong>Kesab Maharana</strong> &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/kesab-maharana-221a01352">LinkedIn</a> &nbsp;·&nbsp;
     <a href="https://github.com/Kesab2909">GitHub</a>
   </sub>
 </div>
-**Kesab2909/Kesab2909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
