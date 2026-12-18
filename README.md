@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:111827,100:0B253A&height=130&section=header&text=KESAB%20MAHARANA&fontSize=38&fontColor=F8FAFC&fontAlignY=42&desc=Cloud%20%26%20Infrastructure%20Engineer%20%7C%20Systems%20%26%20Platform%20Engineering&descSize=13&descColor=38BDF8&descAlignY=66" width="100%" alt="Kesab Maharana" />
+# Kesab Maharana
 
 <a href="https://github.com/Kesab2909">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3000&pause=1400&color=34D399&center=true&vCenter=true&width=680&lines=Cloud+Infrastructure+%E2%80%A2+Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+Linux+Internals;Building+deterministic%2C+hardened%2C+production-grade+systems.;BSc+Computer+Science+%40+BITS+Pilani+%7C+Bengaluru%2C+India" alt="Typing SVG" />
